@@ -1,0 +1,101 @@
+
+.edit-api-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: #f1f5f9;
+}
+
+.edit-api-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.edit-api-card h1 {
+  margin-bottom: 8px;
+  color: #172554;
+}
+
+.edit-api-card p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.edit-api-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-api-card label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.edit-api-card input,
+.edit-api-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.edit-api-card input:focus,
+.edit-api-card select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.edit-api-card button {
+  padding: 12px;
+  margin-top: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-api-card button:hover {
+  background: #1d4ed8;
+}
+
+.edit-api-card .cancel-button {
+  margin-top: 0;
+  background: #64748b;
+}
+
+.edit-api-card .cancel-button:hover {
+  background: #475569;
+}
+
+.edit-api-card .edit-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-api-card .edit-checkbox input {
+  width: auto;
+}
+
+.edit-api-card .edit-success {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.edit-api-card .edit-error {
+  color: #dc2626;
+  font-weight: 600;
+}
