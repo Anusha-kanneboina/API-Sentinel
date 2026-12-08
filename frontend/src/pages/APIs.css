@@ -25,3 +25,46 @@
 .empty-message h3 { color:#1d2b4b; margin:0 0 7px; }.empty-message p { margin:0; font-size:12px; }
 .error-panel { color:#b4232c; background:#fff1f1; }
 @media(max-width:760px) { .apis-main { padding:25px 16px; }.api-toolbar { flex-direction:column; }.api-toolbar select { width:100%; }.apis-page-heading { align-items:flex-start; flex-direction:column; }.add-api-button { width:100%; } }
+
+
+.api-check-result {
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin: 8px 0;
+}
+
+.api-check-result h4 {
+  margin: 0 0 12px;
+  font-size: 17px;
+}
+
+.result-success {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.result-failed {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+.check-result-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  font-size: 14px;
+}
+
+.check-result-details p {
+  width: 100%;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.check-loading {
+  padding: 12px;
+  color: #2563eb;
+  font-weight: 600;
+}

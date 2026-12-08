@@ -9,6 +9,7 @@ import APIs from './pages/APIs';
 import AddAPI from './pages/AddAPI';
 import EditAPI from './pages/EditAPI';
 import APIHistory from './pages/APIHistory';
+import Companies from './pages/Companies';
 
 function App() {
   const isAuthenticated = useSelector(
@@ -35,6 +36,14 @@ function App() {
       <Route
         path="/dashboard"
         element={isAuthenticated ? <Dashboard /> : <Navigate to="/login" replace />}
+      />
+      <Route
+        path="/companies"
+        element={
+          isAuthenticated
+            ? <Companies />
+            : <Navigate to="/login" replace />
+        }
       />
 
       <Route

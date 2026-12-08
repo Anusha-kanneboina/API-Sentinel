@@ -29,6 +29,11 @@ function Sidebar() {
           <span>⌁</span> Monitored APIs
         </NavLink>
       </nav>
+      <NavLink
+        to="/companies"
+        className={({ isActive }) => isActive ? 'active' : ''}>
+        <span>🏢</span> Companies
+      </NavLink>
 
       <div className="sidebar-footer">
         <div className="sidebar-status"><span /> Monitoring workspace</div>
