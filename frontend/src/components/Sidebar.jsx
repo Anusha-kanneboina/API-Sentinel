@@ -1,3 +1,4 @@
+
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { logout } from '../features/auth/authSlice';
@@ -11,6 +12,12 @@ function Sidebar() {
     navigate('/', { replace: true });
   };
 
+  const menuItems = [
+    { path: '/dashboard', label: 'Dashboard', icon: '▦' },
+    { path: '/apis', label: 'Monitored APIs', icon: '⌁' },
+    { path: '/companies', label: 'Companies', icon: '▣' },
+  ];
+
   return (
     <aside className="app-sidebar">
       <div className="sidebar-brand">
@@ -21,24 +28,34 @@ function Sidebar() {
         </div>
       </div>
 
-      <nav className="sidebar-nav">
-        <NavLink to="/dashboard" className={({ isActive }) => isActive ? 'active-menu' : ''}>
-          <span>▦</span> Dashboard
-        </NavLink>
-        <NavLink to="/apis" className={({ isActive }) => isActive ? 'active-menu' : ''}>
-          <span>⌁</span> Monitored APIs
-        </NavLink>
+      <nav className="sidebar-nav" aria-label="Main navigation">
+        {menuItems.map((item) => (
+          <NavLink
+            key={item.path}
+            to={item.path}
+            end={item.path === '/dashboard'}
+            className={({ isActive }) =>
+              isActive ? 'active-menu' : ''
+            }
+          >
+            <span className="menu-icon">{item.icon}</span>
+            <span className="menu-label">{item.label}</span>
+          </NavLink>
+        ))}
       </nav>
-      <NavLink
-        to="/companies"
-        className={({ isActive }) => isActive ? 'active' : ''}>
-        <span>🏢</span> Companies
-      </NavLink>
 
       <div className="sidebar-footer">
-        <div className="sidebar-status"><span /> Monitoring workspace</div>
-        <button type="button" className="logout-button" onClick={handleLogout}>
-          <span>↪</span> Sign out
+        <div className="sidebar-status">
+          <span /> Monitoring workspace
+        </div>
+
+        <button
+          type="button"
+          className="logout-button"
+          onClick={handleLogout}
+        >
+          <span className="logout-icon">↪</span>
+          Sign out
         </button>
       </div>
     </aside>
