@@ -2,6 +2,7 @@ import './Login.css';
 import { useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { loginUser } from '../features/auth/authThunk';
+import { Link } from 'react-router-dom';
 
 function Login() {
   const dispatch = useDispatch();
@@ -73,6 +74,10 @@ return (
         </button>
 
       </form>
+
+      <p style={{ textAlign: 'center', marginTop: '20px', fontSize: '14px' }}>
+        Don't have an account? <Link to="/register">Create Account</Link>
+      </p>
 
       <div className="login-footer">
         © 2026 API Sentinel. All rights reserved.
